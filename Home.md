@@ -8,5 +8,8 @@ API 명세서
 * [`/auth/signup/check?email={email}` - 이메일 중복확인](중복확인)
 * [`/auth/signup` - 회원가입](회원가입)
 * [`/auth/login` - 로그인](로그인)
+
+## userDetail
+* [`/userDetail` - 사용자 상세정보 생성](사용자 상세정보 생성)
  
 
