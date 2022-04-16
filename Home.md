@@ -11,5 +11,7 @@ API 명세서
 
 ## userDetail
 * [`/userDetail` - 사용자 상세정보 생성](상세정보)
- 
+
+## character
+* [`/character?date={date}` - 해당날짜 사용자 캐릭터 확인](날짜로캐릭터확인)
 
