@@ -17,4 +17,5 @@ API 명세서
 * [`/character` - 오늘날짜로 사용자 캐릭터 생성](캐릭터생성)
 * [`/character/:usrChrIdx/comment` - 칭찬 생성](칭찬생성)
 * [`/character/:usrChrIdx/comment` - 칭찬 수정](칭찬수정)
+* [`/character/:usrChrIdx/comment` - 칭찬 삭제](칭찬삭제)
 
