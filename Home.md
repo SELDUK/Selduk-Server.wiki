@@ -14,6 +14,7 @@ API 명세서
 
 ## character
 * [`/character?date={date}` - 해당날짜로 사용자 캐릭터 확인](날짜로캐릭터확인)
+* [`/character/:usrChrIdx` - 인덱스로 사용자 캐릭터 확인](인덱스로캐릭터확인)
 * [`/character` - 오늘날짜로 사용자 캐릭터 생성](캐릭터생성)
 * [`/character/:usrChrIdx/comment` - 칭찬 생성](칭찬생성)
 * [`/character/:usrChrIdx/comment` - 칭찬 수정](칭찬수정)
