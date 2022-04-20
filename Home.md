@@ -22,3 +22,6 @@ API 명세서
 
 ## calendar
 * [`/calendar?date={date}` - 해당날짜 달력 조회](날짜로달력조회)
+
+## aboutMe
+* [`/aboutMe?order={order}` - aboutMe 조회](aboutMe조회)
