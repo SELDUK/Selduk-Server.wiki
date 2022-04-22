@@ -26,3 +26,6 @@ API 명세서
 ## aboutMe
 * [`/aboutMe?order={order}` - aboutMe 조회](aboutMe조회)
 * [`/aboutMe` - aboutMe 생성, 수정, 삭제](aboutMe생성,수정,삭제)
+
+## selfLove
+* [`/selfLove` - 애정도 조회](애정도조회)
