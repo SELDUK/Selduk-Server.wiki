@@ -10,7 +10,7 @@ API 명세서
 * [`/auth/login` - 로그인](로그인)
 
 ## userDetail
-* [`/userDetail` - 사용자 상세정보 생성](상세정보)
+* [`/user-detail` - 사용자 상세정보 생성](상세정보)
 
 ## character
 * [`/character?date={date}` - 해당날짜로 사용자 캐릭터 조회](날짜로캐릭터조회)
@@ -25,8 +25,8 @@ API 명세서
 * [`/calendar/button` - 달력 버튼 조회](달력버튼조회)
 
 ## aboutMe
-* [`/aboutMe?order={order}` - aboutMe 조회](aboutMe조회)
-* [`/aboutMe` - aboutMe 생성, 수정, 삭제](aboutMe생성,수정,삭제)
+* [`/about-me?order={order}` - aboutMe 조회](aboutMe조회)
+* [`/about-me` - aboutMe 생성, 수정, 삭제](aboutMe생성,수정,삭제)
 
 ## selfLove
-* [`/selfLove` - 애정도 조회](애정도조회)
+* [`/self-love` - 애정도 조회](애정도조회)
